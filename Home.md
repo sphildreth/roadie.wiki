@@ -1,0 +1,8 @@
+Welcome to the roadie-dotnetcore wiki!
+
+Simple steps to getting your own Roadie instance going:
+1. Setup a database server. Follow the [setup guide](Setup).
+2. Modify the appsettings.json configurations. Follow the [configuration guide](configuration).
+3. Process your music files. Follow the [adding music guide](adding-music).
+4. Setup some client (roadie-vuejs is recommended) and point your browser to it. Create a new login (first login is set with admin rights). 
+5. Search, find music, click play and enjoy streaming goodness.
