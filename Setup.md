@@ -11,5 +11,5 @@
   * Use create database [SQL](https://raw.githubusercontent.com/sphildreth/roadie-dotnetcore/master/roadie.sql)
 * Modify connection strings
   * appSettings.json
-* Add 
+* Add some music
 * Profit!
