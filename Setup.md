@@ -8,8 +8,7 @@
 
 ### Install Steps
 * Create Database
-  * Use create database [SQL](roadie-nancy/sql/create_database.sql)
-  * Insert default data [SQL](roadie-nancy/sql/default_data.sql)
+  * Use create database [SQL](roadie-dotnetcore/roadie.sql)
 * Modify connection strings
   * appSettings.json
 * Add some music
