@@ -6,3 +6,5 @@ Simple steps to getting your own Roadie instance going:
 3. Process your music files. Follow the [adding music guide](adding-music).
 4. Setup some client (roadie-vuejs is recommended) and point your browser to it. Create a new login (first login is set with admin rights). 
 5. Search, find music, click play and enjoy streaming goodness.
+
+Also see [this walkthrough](https://github.com/sphildreth/roadie-dotnetcore/wiki/Complete-walkthrough-of-setup-on-Centos-7) on setting up on Centos 7.
