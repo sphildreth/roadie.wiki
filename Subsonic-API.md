@@ -13,3 +13,6 @@ Roadie has a full Subsonic API emulation built in so you can use applications th
   * Username - the name you used to register at Roadie demo site.
   * Password - the password you used to register at Roadie demo site.
   * Server - https://www.roadie.rocks:8080/subsonic
+* Click the "Save" button
+* Click on any Artist then a Release then on the Play icon. 
+* Enjoy!
