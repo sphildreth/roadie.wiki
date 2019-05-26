@@ -54,6 +54,6 @@ Here are the steps:
 * Create a new screen instance and run the server
   * ```screen```
   * Modify the appsettings.json file in the Roadie.Api folder ensure the connection string has the server, user and password setup above for MariaDB.
-  * ```dotnet Roadie.Api.Dll`
+  * ```dotnet Roadie.Api.Dll```
 
 
