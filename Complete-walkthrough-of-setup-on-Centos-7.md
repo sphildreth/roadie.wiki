@@ -32,8 +32,7 @@ Here are the steps:
 
     	location / { 
     	    proxy_pass http://localhost:5555;
-    	}
-    }```
+    	}}```
   * ```setsebool -P httpd_can_network_connect 1```
 * Setup Lets Encrypt
   * [this](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7) is a good reference article from  DigitalOcean.
