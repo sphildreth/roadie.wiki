@@ -6,7 +6,7 @@ Steps I took to setup the [demo site](https://www.roadie.rocks) using Centos 7 (
 
 Here are the steps:
 * Update packages
-  * ```#yum upgrade```
+  * ```# yum upgrade```
 * Create a non-root user with wheel access
   * ```# adduser username```
   * ```# passwd username```
@@ -23,6 +23,8 @@ Here are the steps:
   * ```sudo firewall-cmd --reload```
   * Modify the nginx.conf file to have the port forwarding to proxy to Roadie.Api running (default is at port 5555)
     * ```server { listen 8080 ssl http2; # certificate configurations here location / { proxy_pass http://localhost:5555;}}```
+  * If you are using roadie-vuejs modify the nginx.conf file to have the error_page setup to return to index
+    * ```server { error_page 404 /index.html; index index.html; root /path/to/roadie-vuejs; server_name your_host.your_domain; }```
   * ```setsebool -P httpd_can_network_connect 1```
 * Setup Lets Encrypt
   * [This](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7) is a good reference article from  DigitalOcean.
