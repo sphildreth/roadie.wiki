@@ -22,9 +22,9 @@ Here are the steps:
   * ```sudo firewall-cmd --permanent --zone=public --add-service=https```
   * ```sudo firewall-cmd --reload```
   * Modify the nginx.conf file to have the port forwarding to proxy to Roadie.Api running (default is at port 5555)
-    * ```	location / { 
-	    proxy_pass http://localhost:5555;
-	}```
+    * ```location / { 
+	   proxy_pass http://localhost:5555;
+	 }```
   * ```setsebool -P httpd_can_network_connect 1```
 * Setup Lets Encrypt
   * [this](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7) is a good reference article from  DigitalOcean.
