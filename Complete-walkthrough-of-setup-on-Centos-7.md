@@ -22,14 +22,7 @@ Here are the steps:
   * ```sudo firewall-cmd --permanent --zone=public --add-service=https```
   * ```sudo firewall-cmd --reload```
   * Modify the nginx.conf file to have the port forwarding to proxy to Roadie.Api running (default is at port 5555)
-    * ```server {
-listen 8080 ssl http2;
-ssl_certificate /etc/letsencrypt/live/jamz.sphildreth.com/fullchain.pem; # managed by Certbot
-ssl_certificate_key /etc/letsencrypt/live/jamz.sphildreth.com/privkey.pem; # managed by Certbot
-include /etc/letsencrypt/options-ssl-nginx.conf; # managed by Certbot
-ssl_dhparam /etc/letsencrypt/ssl-dhparams.pem; # managed by 
-location / { 
- proxy_pass http://localhost:5555;
+    * ```server { listen 8080 ssl http2; # certificate configurations here location / {  proxy_pass http://localhost:5555;
 }}```
   * ```setsebool -P httpd_can_network_connect 1```
 * Setup Lets Encrypt
