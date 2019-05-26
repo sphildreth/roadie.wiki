@@ -25,7 +25,7 @@ Here are the steps:
     * ```server { listen 8080 ssl http2; # certificate configurations here location / { proxy_pass http://localhost:5555;}}```
   * ```setsebool -P httpd_can_network_connect 1```
 * Setup Lets Encrypt
-  * [this](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7) is a good reference article from  DigitalOcean.
+  * [This](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7) is a good reference article from  DigitalOcean.
   * This requires your domain to have a DNS record. Ensure that your IP for your server resolves to a DNS address by creating at least the 'www.your_server.your_domain' DNS A record.
   * ```sudo yum install certbot-nginx```
   * Modify your Nginx configuration and setup your server name.
