@@ -36,8 +36,10 @@ Here are the steps:
   * ```sudo firewall-cmd --reload```
   * ```sudo systemctl start mariadb```
   * ```sudo systemctl enable mariadb```
+  * ```sudo mysql_secure_installation``` (remember the root password you provide here)
 * Create the database user 
 * Create the database
+  * ```mysql -u root -p roadie < roadie.sql``` (found here)
 * Install dotnet core
 * Install screen
 
