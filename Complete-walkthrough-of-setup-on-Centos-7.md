@@ -11,6 +11,7 @@ Here are the steps:
   * ```# adduser username```
   * ```# passwd username```
   * ```# usermod -aG wheel username```
+  * Now log in as this new user
 * Install Nano and Midnight Commander
   * ```sudo yum install -y nano mc```
 * Install Nginx 
@@ -22,12 +23,19 @@ Here are the steps:
   * ```sudo firewall-cmd --reload```
   * ```setsebool -P httpd_can_network_connect 1```
 * Setup Lets Encrypt
+  * [this](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7) is a good reference article from  DigitalOcean.
   * This requires your domain to have a DNS record. Ensure that your IP for your server resolves to a DNS address by creating at least the 'www.your_server.your_domain' DNS A record.
   * ```sudo yum install certbot-nginx```
   * Modify your Nginx configuration and setup your server name.
   * ```sudo systemctl reload nginx```
   * ```sudo certbot --nginx -d your_hostname.your_domain -d www.your_hostname.your_domain```
 * Install MariaDB
+  * ```sudo nano /etc/yum.repos.d/MariaDB.repo```
+  * ```sudo yum install MariaDB-server MariaDB-client -y```
+  * ```sudo firewall-cmd --zone=public --permanent --add-port=8080/tcp```
+  * ```sudo firewall-cmd --reload```
+  * ```sudo systemctl start mariadb```
+  * ```sudo systemctl enable mariadb```
 * Create the database user 
 * Create the database
 * Install dotnet core
