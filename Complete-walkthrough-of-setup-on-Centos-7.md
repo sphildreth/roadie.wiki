@@ -6,11 +6,11 @@ Steps I took to setup the [demo site](https://www.roadie.rocks) using Centos 7 (
 
 Here are the steps:
 * Update packages
-  * ## yum upgrade
+  * ```#yum upgrade```
 * Create a non-root user with wheel access
-  * ## adduser username
-  * ## passwd username
-  * ## usermod -aG wheel username
+  * ```# adduser username```
+  * ```# passwd username```
+  * ```# usermod -aG wheel username```
 * Install Nano and Midnight Commander
   * sudo yum install -y nano mc
 * Install Nginx 
