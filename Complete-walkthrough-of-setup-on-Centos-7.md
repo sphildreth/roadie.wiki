@@ -57,7 +57,7 @@ Here are the steps:
   * ```screen```
   * Modify the appsettings.json file in the Roadie.Api folder ensure the connection string has the server, user and password setup above for MariaDB.
   * Ensure you have your CORSOrigin setup proper for the demo server (running at www.roadie.rocks) the configuration is:
-    * ```"CORSOrigins": "https://www.roadie.rocks|https://roadie.rocks|https://www.roadie.rocks:8080"```
+    * ```"CORSOrigins": "https://www.roadie.rocks|https://www.roadie.rocks:8080"```
   * ```dotnet Roadie.Api.Dll```
 
 
