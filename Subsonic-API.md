@@ -5,6 +5,7 @@ Roadie has a full Subsonic API emulation built in so you can use applications th
 * [substreamer](https://play.google.com/store/apps/details?id=com.ghenry22.substream2)
 * [MusicBee for Windows](https://getmusicbee.com/) with [plugin](http://musicbee.wikia.com/wiki/Subsonic_Client)
 * [Jamstash](http://jamstash.com/#/library)
+* [Foobar2000](https://www.foobar2000.org/) with [plugin](https://github.com/hypfvieh/foo_subsonic)
 
 ### How to setup Jamstash to work with Roadie demo site
 * Create an account on the [Roadie demo site](https://www.roadie.rocks).
