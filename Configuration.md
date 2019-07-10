@@ -28,6 +28,10 @@ The appsettings.json file settings for the roadie applications.
 * Size of image to serve on a "medium" request
 * Default is 320x320
 
+**DontDoMetaDataProvidersSearchArtists**
+* When adding new music for these artists don't do metadata providers query
+* Default is "Various Artists" and "Sound Tracks" (see "Special Artists")
+
 **FileExtensionsToDelete**
 * A collection of file extensions to delete after processing "inbound" folder. 
 * Default is ".cue", ".db", ".gif", ".html", ".ini", ".jpg", ".jpeg", ".log", ".mpg", ".m3u", ".png", ".nfo", ".nzb", ".sfv", ".srr", ".txt", ".url"
