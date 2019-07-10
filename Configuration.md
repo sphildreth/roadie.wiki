@@ -1,4 +1,4 @@
-The appsettings.json file settings for the roadie applications.
+The appsettings.json file settings for the roadie applications. These values are in a "RoadieSettings" root level configuration object.
 
 ## General Settings
 
