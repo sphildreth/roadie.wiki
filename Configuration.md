@@ -16,7 +16,7 @@ The appsettings.json file settings for the roadie applications.
 
 **DefaultTimeZone**
 * When a new user is created this is the timezone set for them. Default is "US/Central".
-* Default is ""US/Central"
+* Default is "US/Central"
 
 **DontDoMetaDataProvidersSearchArtists**
 * When adding new music for these artists don't do metadata providers query.
@@ -104,7 +104,8 @@ The appsettings.json file settings for the roadie applications.
 * Example is ```{ "ApiName": "BingImageSearch", "Key": "bing_api_key" }```
 
 ## Processing
-ID3 Metadata is parsed in this order:
+
+ID3 Metadata is parsed/processed in this order:
 Read From ID3 Tags > Parse From FileName > Search MusicBrainz > Search LastFM > Search Discogs
 
 **DoAudioCleanup**
