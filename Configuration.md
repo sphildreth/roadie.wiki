@@ -152,4 +152,10 @@ Read From ID3 Tags > Parse From FileName > Search MusicBrainz > Search LastFM > 
 * Example would be ```{ "order": 1, "key": "~", "replaceWith": "" }``` to replace all tildes (~) with space ("").
 * No Default
 
+**PreInspectScript**
+* Powershell script to execute before running Inspector on a folder.
+* No Default
 
+**PostInspectScript**
+* Powershell script to execute after running Inspector on a folder.
+* No Default
