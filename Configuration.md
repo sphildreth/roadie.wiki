@@ -38,6 +38,12 @@ The appsettings.json file settings for the roadie applications.
 * URI collection to setup for CORS allow domains, seperated by a pipe "|" character
 * No Default
 
+## Database
+
+**ConnectionStrings:RoadieDatabaseConnection**
+* EF Core connection string to the Roadie API database.
+* No default
+
 ## Imaging
 
 **ThumbnailImageSize**
@@ -74,10 +80,14 @@ The appsettings.json file settings for the roadie applications.
 * Use SSL when creating a connection to the SMTP server.
 * Default is true (enabled)
 
-## Integrations
+## Integrations (meta data and search provider integrations)
 
 **ITunesProviderEnabled**
 * Use iTunes as a metadata provider.
+* Default is true (enabled)
+
+**SpotifyProviderEnabled**
+* Use Spotify as a metadata provider.
 * Default is true (enabled)
 
 **MusicBrainzProviderEnabled**
@@ -87,6 +97,7 @@ The appsettings.json file settings for the roadie applications.
 **LastFmProviderEnabled**
 * Use LastFM as a metadata provider (requires API Key).
 * Default is true (enabled)
+
 
 
 
