@@ -17,23 +17,54 @@ The appsettings.json file settings for the roadie applications.
 * Default is ""US/Central"
 
 **ThumbnailImageSize**
-* Size of thumbnail images to serve on "thumbnail" requests
+* Size of thumbnail images to serve on "thumbnail" requests.
 * Default is 80x80
 
 **MediumImageSize**
-* Size of image to serve on a "medium" request
+* Size of image to serve on a "medium" request.
 * Default is 160x160
 
 **LargeImageSize**
-* Size of image to serve on a "medium" request
+* Size of image to serve on a "medium" request.
 * Default is 320x320
 
 **DontDoMetaDataProvidersSearchArtists**
-* When adding new music for these artists don't do metadata providers query
+* When adding new music for these artists don't do metadata providers query.
 * Default is "Various Artists" and "Sound Tracks" (see "Special Artists")
+
+**RecordNoResultSearches**
+* When a search is performed and no artist results are found then log the query.
+* Default is true (enabled)
+
+**ArtistNameReplace**
+* When an artist is added to the database replace any found string with a replacement string.
+* Default is "AC/DC": [ "AC; DC", "AC;DC", "AC/ DC", "AC DC" ], "Love/Hate": [ "Love; Hate", "Love;Hate", "Love/ Hate", "Love Hate" ]
 
 **FileExtensionsToDelete**
 * A collection of file extensions to delete after processing "inbound" folder. 
-* Default is ".cue", ".db", ".gif", ".html", ".ini", ".jpg", ".jpeg", ".log", ".mpg", ".m3u", ".png", ".nfo", ".nzb", ".sfv", ".srr", ".txt", ".url"
+* Default is ".accurip", ".cue", ".dat", ".db", ".exe", ".html", ".ini", ".log", ".jpg", ".jpeg", ".par", ".par2", ".pdf", ".png", ".md5", ".mht", ".mpg", ".m3u", ".nfo", ".nzb", ".pls", ".sfv", ".srr", ".txt", ".url"
 
+**CORSOrigins**
+* URI collection to setup for CORS allow domains, seperated by a pipe "|" character
+* No Default
+
+**SmtpFromAddress**
+* Emails will be sent from this address.
+* Default is "noreply@roadie.rocks"
+
+**SmtpPort**
+* Email server port for sending emails.
+* Default is 587
+
+**SmtpUsername**
+* Email server username to send SMTP emails.
+* Default is "roadie"
+
+**SmtpHost**
+* Email server to send SMTP emails.
+* Default is "smtp.roadie.rocks"
+
+**SmtpUseSSl**
+* Use SSL when creating a connection to the SMTP server.
+* Default is true (enabled)
 
