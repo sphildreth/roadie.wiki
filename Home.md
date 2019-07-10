@@ -1,4 +1,4 @@
-Welcome to the roadie-dotnetcore wiki!
+Welcome to the Roadie API wiki!
 
 Simple steps to getting your own Roadie instance going:
 1. Setup a database server. Follow the [setup guide](Setup).
