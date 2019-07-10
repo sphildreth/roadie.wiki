@@ -98,6 +98,9 @@ The appsettings.json file settings for the roadie applications.
 * Use LastFM as a metadata provider (requires API Key).
 * Default is true (enabled)
 
+**Integrations:ApiKeys**
+* A object that has the ApiName and the Key value to use for the Api.
+* Example is ```{ "ApiName": "BingImageSearch", "Key": "bing_api_key" }```
 
 
 
