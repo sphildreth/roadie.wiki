@@ -148,15 +148,23 @@ Read From ID3 Tags > Parse From FileName > Search MusicBrainz > Search LastFM > 
 * When cleaning up any string (e.g., Artist Name, Release Title, Track Title) perform a Regex remove using this value and remove any matches.
 * Default is ```\b[0-9]+\s#\s\b```
 
+**ReleaseRemoveStringsRegex**
+* When cleaning up Release Title perform a Regex remove using this value and remove any matches.
+* No Default
+
+**TrackRemoveStringsRegex**
+* When cleaning up Track Title perform a Regex remove using this value and remove any matches.
+* No Default
+
 **ReplaceStrings**
 * A list of objects to iterate over and perform replacements when cleaning up any string (see RemoveStringsRegex).
 * Example would be ```{ "order": 1, "key": "~", "replaceWith": "" }``` to replace all tildes (~) with space ("").
 * No Default
 
 **PreInspectScript**
-* Powershell script to execute before running Inspector on a folder.
+* Powershell script filename to execute before running Inspector on a folder.
 * No Default
 
 **PostInspectScript**
-* Powershell script to execute after running Inspector on a folder.
+* Powershell script filename to execute after running Inspector on a folder.
 * No Default
