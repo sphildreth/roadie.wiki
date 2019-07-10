@@ -1,28 +1,35 @@
-The settings.json file contains most of the settings for the roadie applications (not connection strings to the database those are in the app.config files).
+The appsettings.json file settings for the roadie applications.
 
 **SiteName**
-The name to display on your instance. Default is "Roadie".
+* The name to display on your instance. 
+* Default is "Roadie".
 
 **InboundFolder**
-The full path to a folder where you put music to be processed.
+* The full path to a folder where you put music to be processed.
+* Default is "M:\inbound"
 
 **LibraryFolder**
-The "storage_root" (or root path) to use for processed files. This is the topmost path for your processed media library.
+* The "storage_root" (or root path) to use for processed files. This is the topmost path for your processed media library.
+* Default is "M:\library"
 
 **DefaultTimeZone**
-When a new user is created this is the timezone set for them. Default is "US/Central".
-# WIP
+* When a new user is created this is the timezone set for them. Default is "US/Central".
+* Default is ""US/Central"
 
-**DiagnosticsPassword** 
-A debug tool used by NancyFX to enable the diagnostics panel. Defaults to the SiteName value. See [here](https://github.com/NancyFx/Nancy/wiki/Diagnostics)for more details.
+**ThumbnailImageSize**
+* Size of thumbnail images to serve on "thumbnail" requests
+* Default is 80x80
 
-**ListenAddress**
-Address to bind Roadie to. Default is "http://+:3579" which means all network addresses on port 3579.
+**MediumImageSize**
+* Size of image to serve on a "medium" request
+* Default is 160x160
 
-**WebsocketAddress**
-Address to bind websocket for SignalR. Default is ws://localhost:3579/websocket.
+**LargeImageSize**
+* Size of image to serve on a "medium" request
+* Default is 320x320
 
 **FileExtensionsToDelete**
-A collection of file extensions to delete after processing "inbound" folder. Default is ".cue", ".db", ".gif", ".html", ".ini", ".jpg", ".jpeg", ".log", ".mpg", ".m3u", ".png", ".nfo", ".nzb", ".sfv", ".srr", ".txt", ".url"
+* A collection of file extensions to delete after processing "inbound" folder. 
+* Default is ".cue", ".db", ".gif", ".html", ".ini", ".jpg", ".jpeg", ".log", ".mpg", ".m3u", ".png", ".nfo", ".nzb", ".sfv", ".srr", ".txt", ".url"
 
 
