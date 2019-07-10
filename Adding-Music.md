@@ -48,9 +48,5 @@ Roadie puts music into an opinionated structure to help organize large music col
 ### Various Artists
 * "Various Artist" artist is a special meta-artist used to group compilation albums that are not associated to a single artist. An example is the "Now That's What I Call Music" series. 
 
-## Adding Music
-* Call the admin/scan/library
-** Rescan the "library" adding/updating any found music.
-* Call the admin/scan/inbound
-** Rescan the "inbound" folder and add to the "library" folder any found music.
+
 
