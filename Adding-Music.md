@@ -43,7 +43,7 @@ Roadie puts music into an opinionated structure to help organize large music col
 
 ## Special Artists
 ### Sound Tracks
-* "Sound Track" artist is a special meta-artist as generally a sound track contains many contributing artists. It is important to hat the TOPE set on each track of a "Sound Track" in order to get "Contributing" properly set on the track artist.
+* "Sound Track" artist is a special meta-artist as generally a sound track contains many contributing artists. It is important to have the TOPE set on each track of a "Sound Track" in order to get "Contributing" properly set on the track artist.
 * Any release that has the genre of "Soundtrack" set is processed like a Sound Track
 ### Various Artists
 * "Various Artist" artist is a special meta-artist used to group compilation albums that are not associated to a single artist. An example is the "Now That's What I Call Music" series. 
