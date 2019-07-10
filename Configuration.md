@@ -147,5 +147,9 @@ Read From ID3 Tags > Parse From FileName > Search MusicBrainz > Search LastFM > 
 * When cleaning up any string (e.g., Artist Name, Release Title, Track Title) perform a Regex remove using this value and remove any matches.
 * Default is ```\b[0-9]+\s#\s\b```
 
+**ReplaceStrings**
+* A list of objects to iterate over and perform replacements when cleaning up any string (see RemoveStringsRegex).
+* Example would be ```{ "order": 1, "key": "~", "replaceWith": "" }``` to replace all tildes (~) with space ("").
+* No Default
 
 
