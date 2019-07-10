@@ -100,7 +100,52 @@ The appsettings.json file settings for the roadie applications.
 
 **Integrations:ApiKeys**
 * A object that has the ApiName and the Key value to use for the Api.
+* If a required API Key is not found for an integration that integration is disabled.
 * Example is ```{ "ApiName": "BingImageSearch", "Key": "bing_api_key" }```
+
+## Processing
+ID3 Metadata is parsed in this order:
+Read From ID3 Tags > Parse From FileName > Search MusicBrainz > Search LastFM > Search Discogs
+
+**DoAudioCleanup**
+* When using Inspector if this is enabled then audio metadata is cleaned up.
+* Default is true (enabled)
+
+**DoSaveEditsToTags**
+* When processing ID3 tags if any edits are done, and this is enabled, then the tags are written back to the file.
+* Default is true (enabled)
+
+**DoParseFromFileName**
+* When processing if ID3 tags are invalid then attempt to parse information from filename.
+* Default is true (enabled)
+
+**DoParseFromMusicBrainz** 
+* When processing if ID3 tags are invalid, and other processing parsers failed, then attempt to parse information from MusicBrainz (API Key is required)
+* Default is true (enabled)
+
+**DoParseFromLastFM** 
+* When processing if ID3 tags are invalid, and other processing parsers failed, then attempt to parse information from LastFM (API Key is required)
+* Default is true (enabled)
+
+**DoParseFromDiscogsDB** 
+* When processing if ID3 tags are invalid, and other processing parsers failed, then attempt to parse information from Discogs (API Key is required)
+* Default is true (enabled)
+
+**MaximumArtistImagesToAdd**
+* When processing and images are found this is the maximum number of Artist images to add to the database.
+* Default is 12
+
+**MaximumReleaseImagesToAdd**
+* When processing and images are found this is the maximum number of Release images to add to the database.
+* Default is 12
+
+**MaxImageWidth**
+* When processing and adding images to the database this is the maximum image size, images over this size are resized.
+* Default is 2048
+
+**RemoveStringsRegex**
+* When cleaning up any string (e.g., Artist Name, Release Title, Track Title) perform a Regex remove using this value and remove any matches.
+* Default is ```\b[0-9]+\s#\s\b```
 
 
 
