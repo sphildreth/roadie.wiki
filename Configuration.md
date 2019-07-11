@@ -144,6 +144,10 @@ Read From ID3 Tags > Parse From FileName > Search MusicBrainz > Search LastFM > 
 * When processing and adding images to the database this is the maximum image size, images over this size are resized.
 * Default is 2048
 
+**MaximumImageSize**
+* When serving an image request this is the maximum size of the image, any image found larger is resized.
+* Default is 2048
+
 **RemoveStringsRegex**
 * When cleaning up any string (e.g., Artist Name, Release Title, Track Title) perform a Regex remove using this value and remove any matches.
 * Default is ```\b[0-9]+\s#\s\b```
