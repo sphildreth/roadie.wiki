@@ -38,6 +38,10 @@ The appsettings.json file settings for the roadie applications. These values are
 * URI collection to setup for CORS allow domains, seperated by a pipe "|" character
 * No Default
 
+**UseRegistrationTokens**
+* When true then require a Invite token to allow a user to register, without this token the user cannot register.
+* Default is false (disabled, allow any users to register; a public instance)
+
 ## Database
 
 **ConnectionStrings:RoadieDatabaseConnection**
