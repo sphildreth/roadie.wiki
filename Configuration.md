@@ -15,7 +15,7 @@ The appsettings.json file settings for the roadie applications. These values are
 * Default is "M:\library"
 
 **ImageFolder**
-* The "image_storage_root" (or image root path) to use for storing images for Roadie. This is the image path which holds images for Collections, Labels, and User images. 
+* The "image_storage_root" (or image root path) to use for storing images for Roadie. This is the image path which holds images for Collections, Labels, Playlists and User images. 
 * Default is empty, which default to LibraryFolder.
 
 **DefaultTimeZone**
