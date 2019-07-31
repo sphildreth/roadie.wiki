@@ -14,6 +14,10 @@ The appsettings.json file settings for the roadie applications. These values are
 * The "storage_root" (or root path) to use for processed files. This is the topmost path for your processed media library.
 * Default is "M:\library"
 
+**ImageFolder**
+* The "image_storage_root" (or image root path) to use for storing images for Roadie. This is the image path which holds images for Collections, Labels, and User images. 
+* Default is empty, which default to LibraryFolder.
+
 **DefaultTimeZone**
 * When a new user is created this is the timezone set for them. Default is "US/Central".
 * Default is "US/Central"
