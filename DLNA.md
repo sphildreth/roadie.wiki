@@ -1,6 +1,6 @@
 ## DLNA 
 
-Both UPnP and DLNA are implemented in Roadie via a fork of the [SimpleDLNA](https://github.com/nmaier/simpleDLNA)library.
+Both UPnP and DLNA are implemented in Roadie via a fork of the [SimpleDLNA](https://github.com/nmaier/simpleDLNA) library.
 
 ## Tested devices
 * Pioneer Receiver
