@@ -51,11 +51,24 @@ The appsettings.json file settings for the roadie applications. These values are
 * When true then require a Invite token to allow a user to register, without this token the user cannot register.
 * Default is false (disabled, allow any users to register; a public instance)
 
-## Database
-
-**ConnectionStrings:RoadieDatabaseConnection**
-* EF Core connection string to the Roadie API database.
+**ConnectionString**
+* EF Core connection string to the Roadie API database when using a server (not used on File database)
 * No default
+
+## FileDatabaseOptions 
+**FileDatabaseFormat**
+* Format to save data files in. Each table is stored as a single file.
+* Options are: "CSV", "BSON", "JSON", and "XML".
+* Default is "JSON"
+
+**DatabaseName**
+* Name for the File database provider.
+* Default is "roadie"
+
+**DatabaseFolder**
+* Name of the folder to store the database files
+* Default is "M:\db"
+
 
 ## Imaging
 
