@@ -1,5 +1,7 @@
 Welcome to the Roadie API wiki!
 
+Roadie setup is simple; configure appsettings.json file, "register" via roadie-vuejs, add some music files, scan library, profit!
+
 Simple steps to getting your own Roadie instance going:
 1. Database
     * If you want to use a database server. Follow the [setup guide](Setup).
