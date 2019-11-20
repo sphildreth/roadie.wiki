@@ -2,6 +2,11 @@ The appsettings.json file settings for the roadie applications. These values are
 
 ## General Settings
 
+**DbContextToUse**
+* The database engine to use for your instance.
+* Options are: "File" and "MySQL"
+* Default is "MySQL"
+
 **SiteName**
 * The name to display on your instance. 
 * Default is "Roadie".
