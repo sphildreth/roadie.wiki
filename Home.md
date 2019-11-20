@@ -1,7 +1,9 @@
 Welcome to the Roadie API wiki!
 
 Simple steps to getting your own Roadie instance going:
-1. Setup a database server. Follow the [setup guide](Setup).
+1. Database
+    * If you want to use a database server. Follow the [setup guide](Setup).
+    * If you want to use files for database. Continue with configuration.
 2. Modify the appsettings.json configurations. Follow the [configuration guide](configuration).
 3. Process your music files. Follow the [adding music guide](adding-music).
 4. Setup some client (roadie-vuejs is recommended) and point your browser to it. Create a new login (first login is set with admin rights). You can also use any Subsonic app ([DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en)is recommended).
