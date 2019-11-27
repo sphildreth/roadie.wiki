@@ -12,4 +12,4 @@ Simple steps to getting your own Roadie instance going:
 4. Setup some client (roadie-vuejs is recommended) and point your browser to it. Create a new login (first login is set with admin rights). You can also use any Subsonic app ([DSub](https://play.google.com/store/apps/details?id=github.daneren2005.dsub&hl=en) is recommended).
 5. Search, find music, click play and enjoy streaming goodness.
 
-Also see [this walkthrough](https://github.com/sphildreth/roadie-dotnetcore/wiki/Complete-walkthrough-of-setup-on-Centos-7) on setting up on Centos 7.
+Also see [this walkthrough](https://github.com/sphildreth/roadie-dotnetcore/wiki/Complete-walkthrough-of-setup-on-Centos-7) on setting up with a MariaDB database on Centos 7.
