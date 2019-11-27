@@ -13,11 +13,11 @@ The appsettings.json file settings for the roadie applications. These values are
 
 **InboundFolder**
 * The full path to a folder where you put music to be processed.
-* Default is "M:\inbound"
+* Default is "data\inbound"
 
 **LibraryFolder**
 * The "storage_root" (or root path) to use for processed files. This is the topmost path for your processed media library.
-* Default is "M:\library"
+* Default is "data\library"
 
 **ImageFolder**
 * The "image_storage_root" (or image root path) to use for storing images for Roadie. This is the image path which holds images for Collections, Labels, Playlists and User images. 
@@ -67,7 +67,7 @@ The appsettings.json file settings for the roadie applications. These values are
 
 **DatabaseFolder**
 * Name of the folder to store the database files
-* Default is "M:\db"
+* Default is "data\db"
 
 
 ## Imaging
