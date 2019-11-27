@@ -4,6 +4,7 @@ Roadie setup is simple; configure appsettings.json file, create a user account (
 
 Simple steps to getting your own Roadie instance going:
 1. Database
+    * If you want to use SQLite continue with setup - no extra steps are necessary.
     * If you want to use a database server. Follow the [setup guide](Setup).
     * If you want to use files for database. See "FileDatabaseOptions" in [configuration guide](configuration).
 2. Modify the appsettings.json configurations. Follow the [configuration guide](configuration).
