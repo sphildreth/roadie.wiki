@@ -72,7 +72,7 @@ Here are the steps:
 * Install dotnet core
   * ```sudo rpm -Uvh https://packages.microsoft.com/config/rhel/7/packages-microsoft-prod.rpm```
   * ```sudo yum update```
-  * ```sudo yum install dotnet-sdk-2.2```
+  * ```sudo yum install dotnet-sdk-<version>```
   * ```dotnet --version```
 * Create a new screen instance and run the server
   * ```screen```
