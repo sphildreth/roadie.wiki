@@ -23,9 +23,23 @@ Here are the steps:
   * ```sudo firewall-cmd --zone=public --permanent --add-port=8080/tcp```
   * ```sudo firewall-cmd --reload```
   * Modify the nginx.conf file to have the port forwarding to proxy to Roadie.Api running (default is at port 5555)
-    * ```server { listen 8080 ssl http2; # certificate configurations here location / { proxy_pass http://localhost:5555;}}```
+      ```
+        server { 
+          listen 8080 ssl http2; # certificate configurations here 
+          location / { 
+              proxy_pass http://localhost:5555;
+          }
+       }
+      ```
   * If you are using roadie-vuejs modify the nginx.conf file to have the error_page setup to return to index
-    * ```server { error_page 404 /index.html; index index.html; root /path/to/roadie-vuejs; server_name your_host.your_domain; }```
+      ```
+      server { 
+             error_page 404 /index.html; 
+             index index.html; 
+             root /path/to/roadie-vuejs; 
+             server_name your_host.your_domain; 
+         }
+      ```
   * ```setsebool -P httpd_can_network_connect 1```
 * Setup Lets Encrypt
   * [This](https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-centos-7) is a good reference article from  DigitalOcean.
@@ -36,6 +50,11 @@ Here are the steps:
   * ```sudo certbot --nginx -d your_hostname.your_domain -d www.your_hostname.your_domain```
 * Install MariaDB
   * ```sudo nano /etc/yum.repos.d/MariaDB.repo```
+  *   ```[mariadb] 
+         name = MariaDB 
+         baseurl = http://yum.mariadb.org/10.1/centos7-amd64 
+         gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
+         gpgcheck=1```
   * ```sudo yum install MariaDB-server MariaDB-client -y```
   * ```sudo firewall-cmd --reload```
   * ```sudo systemctl start mariadb```
