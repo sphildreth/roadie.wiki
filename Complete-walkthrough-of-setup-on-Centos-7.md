@@ -18,6 +18,7 @@ Here are the steps:
   * ```sudo yum install epel-release```
   * ```sudo yum install nginx```
   * ```sudo systemctl start nginx```
+  * ```sudo systemctl enable nginx```
   * If you are using firewall-cmd:
   * * ```sudo firewall-cmd --permanent --zone=public --add-service=http```
   * * ```sudo firewall-cmd --permanent --zone=public --add-service=https```
