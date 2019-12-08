@@ -74,11 +74,32 @@ Here are the steps:
   * ```sudo yum update```
   * ```sudo yum install dotnet-sdk-<version>```
   * ```dotnet --version```
-* Create a new screen instance and run the server
-  * ```screen```
-  * Modify the appsettings.json file in the Roadie.Api folder ensure the connection string has the server, user and password setup above for MariaDB.
-  * Ensure you have your CORSOrigin setup proper for the demo server (running at www.roadie.rocks) the configuration is:
-    * ```"CORSOrigins": "https://www.roadie.rocks|https://www.roadie.rocks:8080"```
-  * ```dotnet Roadie.Api.Dll```
+* Modify the appsettings.json file in the Roadie.Api folder ensure the connection string has the server, user and password setup above for MariaDB.
+* Ensure you have your CORSOrigin setup proper for the demo server (running at www.roadie.rocks) the configuration is:
+* * ```"CORSOrigins": "https://www.roadie.rocks|https://www.roadie.rocks:8080"```
+
+At this point you can either start a screen session and run ```dotnet Roadie.Api.Dll``` or Setup a service:
+* Edit /etc/systemd/system/roadie.service:
+  ```
+    [Unit]  
+    Description=Roadie service  
+
+    [Service]  
+    ExecStart=/usr/bin/dotnet Roadie.Api.dll  
+    WorkingDirectory=/<directory_to_your_Roadie_dll/  
+    User=<user_to_run_as>  
+    Group=<group_to_run_as>  
+    Restart=on-failure  
+    SyslogIdentifier=roadie-service  
+    PrivateTmp=true  
+  
+    [Install]  
+    WantedBy=multi-user.target
+   ```
+* Reload systemd ```sudo systemctl daemon-reload```
+* Start service ```sudo systemctl start roadie```
+* Enable service to restart at boot ```sudo systemctl enable roadie```
+* Check status of service ```sudo systemctl status roadie```
+
 
 
