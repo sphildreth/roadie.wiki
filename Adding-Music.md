@@ -1,6 +1,13 @@
 ## Adding music
 Ensure you have MP3 files with proper ID3 tags setup ([my blog post on this](https://www.sphildreth.com/2019/05/27/preparing-metadata/)) and put a copy of them into the "Incoming" folder, then make a call to the "admin/scan/inbound/" API endpoint (this is a admin level feature in Roadie-VueJS). This scans the inbound folder, searching for additional metadata, puts found MP3 files into the "Library" folder and adds data to the database.
 
+## JSON files
+You can tell Roadie what Artist to use for a folder by supplying a "roadie.artist.json" file which will then populate artist to use for the music in the folder. 
+
+    {
+        "name": "James"
+    }
+
 ## Notes on Folder Structure
 Roadie puts music into an opinionated structure to help organize large music collections.
 
