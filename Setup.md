@@ -2,7 +2,7 @@
 
 # WIP
 
-* Server with dotnet Core > 2.1
+* Server with dotnet Core v5.0
 * MariaDB SQL server
 * Disk storage
 
