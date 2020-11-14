@@ -1,10 +1,10 @@
 ### Requirements
 
-# WIP
-
 * Server with dotnet Core v5.0
 * MariaDB SQL server
 * Disk storage
+
+A complete walkthrough can be found [here](Complete-walkthrough-of-setup-on-Centos-7)
 
 ### Install Steps
 * Create Database
